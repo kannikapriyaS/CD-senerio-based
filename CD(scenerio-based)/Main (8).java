@@ -1,0 +1,19 @@
+//Q8.Write a java program to check if an entered PIN matches the stored ATM PIN before allowing withdrawal.
+import java.util.Scanner;
+public class Main
+{
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        int b=sc.nextInt();
+        if(a==b)
+        {
+            System.out.println("allow withdrawal");
+        }
+       
+        else
+        {
+            System.out.println("does'nt allow withdrawal");
+        }
+    }
+}
